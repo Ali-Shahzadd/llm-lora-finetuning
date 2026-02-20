@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Models & data
+adapters/
+embeddings/
+.cache/
+
+# Data
+data/raw_docs/
+data/train.jsonl
+
+# Environment
+.env
+.venv
